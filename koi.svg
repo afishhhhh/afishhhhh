@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="240" viewBox="0 0 1080 240" role="img" aria-labelledby="title">
+  <title id="title">afishhhhh · Frontend, Hangzhou — a koi over West Lake</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b1734"/><stop offset="1" stop-color="#134466"/>
+    </linearGradient>
+    <path id="star" d="M-2-7h4v5h5v4H2v5h-4V2h-5v-4h5z"/>
+    <clipPath id="frame"><rect width="1080" height="240" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="240" fill="url(#sky)"/>
+    <circle cx="972" cy="58" r="34" fill="#fff0bc"/>
+    <path fill="#192c49" d="M875 163v-19h15v-17h20v-15h24V98h18V84h19V71h25V57h19V45h18V35h30V21h18v145z"/>
+    <path fill="#1c5169" d="M560 189v-15h35v-12h27v-10h20v-12h31v12h20v9h29v12h44v12h85v-9h43v-12h27v-14h29v-16h30v-9h41v-13h20V98h41v111H560z"/>
+    <g fill="#ffefc4">
+      <use href="#star" x="568" y="73"/><use href="#star" x="734" y="36"/><use href="#star" x="910" y="95"/>
+      <path d="M498 139h4v4h-4zM634 44h4v4h-4zM802 23h4v4h-4zM874 48h4v4h-4zM534 29h4v4h-4zM414 44h4v4h-4zM585 128h4v4h-4zM926 18h4v4h-4z"/>
+    </g>
+    <g font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace">
+      <text x="52" y="116" font-size="80" font-weight="bold" letter-spacing="-4" fill="#fff6df">afishhhhh<tspan fill="#ff883e">_</tspan></text>
+      <text x="58" y="159" font-size="20" font-weight="bold" letter-spacing="4" fill="#78e4df">FRONTEND / HANGZHOU</text>
+    </g>
+    <g transform="translate(662 54) scale(7)" shape-rendering="crispEdges">
+    <path fill="#fff5db" d="M6 2h3v1H6ZM16 2h3v1H16ZM4 3h5v1H4ZM16 3h5v1H16ZM2 4h2v1H2ZM6 4h3v1H6ZM15 4h5v1H15ZM1 5h1v1H1ZM5 5h5v1H5ZM15 5h4v1H15ZM23 5h2v1H23ZM0 6h1v1H0ZM7 6h5v1H7ZM14 6h4v1H14ZM23 6h2v1H23ZM0 7h1v1H0ZM7 7h10v1H7ZM22 7h2v1H22ZM0 8h1v1H0ZM3 8h14v1H3ZM21 8h1v1H21ZM24 8h1v1H24ZM1 9h10v1H1ZM15 9h5v1H15ZM25 9h1v1H25ZM3 10h5v1H3ZM26 10h1v1H26ZM28 11h1v1H28Z"/>
+    <path fill="#ffd4ab" d="M2 10h1v1H2ZM8 10h3v1H8ZM16 10h2v1H16ZM4 11h8v1H4Z"/>
+    <path fill="#ff883e" d="M10 1h4v1H10ZM27 1h2v1H27ZM9 2h7v1H9ZM25 2h2v1H25ZM9 3h7v1H9ZM21 3h1v1H21ZM24 3h2v1H24ZM4 4h2v1H4ZM9 4h6v1H9ZM20 4h6v1H20ZM2 5h3v1H2ZM10 5h5v1H10ZM19 5h4v1H19ZM1 6h4v1H1ZM12 6h2v1H12ZM18 6h5v1H18ZM1 7h4v1H1ZM17 7h5v1H17ZM24 7h2v1H24ZM1 8h2v1H1ZM17 8h4v1H17ZM25 8h2v1H25ZM11 9h3v1H11ZM26 9h2v1H26ZM11 10h4v1H11ZM27 10h2v1H27ZM13 11h2v1H13Z"/>
+    <path fill="#f45837" d="M10 0h4v1H10ZM8 1h2v1H8ZM14 1h2v1H14ZM27 2h1v1H27ZM26 3h2v1H26ZM26 4h1v1H26ZM25 5h1v1H25ZM14 9h1v1H14ZM15 10h1v1H15ZM12 11h1v1H12ZM15 11h1v1H15ZM13 12h2v1H13Z"/>
+    <path fill="#0b203a" d="M5 6h2v1H5ZM5 7h2v1H5Z"/>
+    </g>
+    <g fill="none" stroke="#80e5db" stroke-width="4"><circle cx="641" cy="86" r="8"/><circle cx="618" cy="65" r="4"/></g>
+    <path fill="#287e8f" d="M0 195h94v6h81v6h130v-6h138v-6h117v-6h94v-6h107v6h120v-6h105v-6h94v63H0z"/>
+    <path fill="#0b344f" d="M0 208h119v6h125v6h83v-7h138v-6h121v-5h123v5h74v-5h101v-6h124v-6h72v50H0z"/>
+    <path fill="none" stroke="#64cec8" stroke-width="4" d="M28 195h66m110 12h101m97-6h40m95 15h61m-21-27h77m52-6h55m70 6h49m106-12h75M120 227h39m570-4h94m174-12h53"/>
+    <path fill="none" stroke="#ffb66c" stroke-width="4" d="M943 190h56m-78 12h51m-8 13h33m-57 12h21"/>
+  </g>
+</svg>
